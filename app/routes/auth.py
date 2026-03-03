@@ -31,7 +31,7 @@ def register_submit():
     db.session.add(user)
     db.session.commit()
 
-    flash("Compte créé ✅ يمكنك الآن تسجيل الدخول.")
+    flash("Compte créé ")
     return redirect(url_for("auth.login_form"))
 
 @auth_bp.get("/login")
